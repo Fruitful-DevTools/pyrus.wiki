@@ -40,7 +40,7 @@ The `file_manager` module supports the following file types and extensions:
 - Audio: mp3 (.mp3), wav (.wav), aac (.aac), flac (.flac), aiff (.aiff), ogg (.ogg)
 - Text: Microsoft Word (.doc, .docx)
 
-### Class Methods
+### FileManager - Class Methods
 
 The `FileManager` class has the following methods:
 
